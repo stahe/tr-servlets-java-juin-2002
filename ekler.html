@@ -1,0 +1,1740 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Servletler ve JSP sayfaları ile Java'da web programlamaya giriş">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/tr-servlets-java-juin-2002/ekler.html">
+      
+      
+        <link rel="prev" href="devam-edecek.html">
+      
+      
+        <link rel="next" href="programlarin-kaynak-kodu.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>8. Ekler - Servletler ve JSP sayfaları ile Java'da web programlamaya giriş</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Servletler ve JSP sayfaları ile Java'da web programlamaya giriş";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#8-ekler" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Servletler ve JSP sayfaları ile Java&#39;da web programlamaya giriş" class="md-header__button md-logo" aria-label="Servletler ve JSP sayfaları ile Java'da web programlamaya giriş" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Servletler ve JSP sayfaları ile Java'da web programlamaya giriş
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              8. Ekler
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Karanlık moda geç"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık moda geç" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Aydınlık moda geç"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık moda geç" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/tr-servlets-java-juin-2002" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Servletler ve JSP sayfaları ile Java&#39;da web programlamaya giriş" class="md-nav__button md-logo" aria-label="Servletler ve JSP sayfaları ile Java'da web programlamaya giriş" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Servletler ve JSP sayfaları ile Java'da web programlamaya giriş
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/tr-servlets-java-juin-2002" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hoş geldiniz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="giris.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Giriş
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="temel-bilgiler.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Temel Bilgiler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="java-servletlerine-ve-jsp-sayfalarina-giris.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Java servletlerine ve JSP sayfalarına giriş
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="oturum-izleme.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Oturum izleme
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="impots-uygulamasi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. IMPOTS uygulaması
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="xml-ve-java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. XML ve JAVA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="devam-edecek.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Devam edecek...
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Ekler
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="ekler.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Ekler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#81-web-gelistirme-araclar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. Web geliştirme araçları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8.1. Web geliştirme araçları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#811-web-sunucular-tarayclar-komut-dosyas-dilleri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.1. Web Sunucuları, Tarayıcılar, Komut Dosyası Dilleri
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#812-araclar-nerede-bulabilirim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.2. Araçları nerede bulabilirim?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#813-easyphp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.3. EasyPHP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8.1.3. EasyPHP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#8131-yonetim-php" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.3.1. Yönetim PHP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8132-apache-yonetimi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.3.2. Apache Yönetimi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8133-apache-yaplandrma-dosyas-htpdconf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.3.3. Apache yapılandırma dosyası htpd.conf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8134-mysqlin-phpmyadmin-ile-yonetimi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.3.4. MySQL&#x27;in PhpMyAdmin ile yönetimi
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#814-php" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.4. PHP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#815-perl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.5. PERL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#816-vbscript-javascript-perlscript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.6. Vbscript, Javascript, Perlscript
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#817-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.7. JAVA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#818-apache-sunucusu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.8. Apache Sunucusu
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8.1.8. Apache Sunucusu">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#8181-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.8.1. Configuration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8182-php-apache-baglants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.8.2. PHP - Apache bağlantısı
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8183-perl-apache-baglants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.8.3. PERL-APACHE bağlantısı
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#819-pws-sunucusu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.9. PWS sunucusu
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8.1.9. PWS sunucusu">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#8191-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.9.1. Installation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8192-ilk-testler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.9.2. İlk testler
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8193-php-pws-baglants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.9.3. PHP - PWS bağlantısı
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8110-tomcat-java-servletleri-ve-jsp-sayfalar-java-sunucu-sayfalar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.10. Tomcat: Java servletleri ve JSP sayfaları (Java Sunucu Sayfaları)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8.1.10. Tomcat: Java servletleri ve JSP sayfaları (Java Sunucu Sayfaları)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81101-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.10.1. Installation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#81102-tomcat-web-sunucusunu-baslatmadurdurma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.10.2. Tomcat Web Sunucusunu Başlatma/Durdurma
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8111-jbuilder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1.11. Jbuilder
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="programlarin-kaynak-kodu.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Programların kaynak kodu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="javascript.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Javascript
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="toc14772369" name="toc14772369" class="odt-bookmark-anchor"></span></p>
+<h1 id="8-ekler">8. <span style="color: #365f91">Ekler</span></h1>
+<p><span id="toc14772370" name="toc14772370" class="odt-bookmark-anchor"></span></p>
+<h2 id="81-web-gelistirme-araclar">8.1. <span style="color: #4f81bd">Web geliştirme araçları</span></h2>
+<p>Burada, web geliştirme için gerekli araçların nereden bulunabileceğini ve nasıl kurulacağını belirtmekteyiz. Bazı araçların sürümleri güncellenmiştir ve burada verilen açıklamalar en yeni sürümler için artık geçerli olmayabilir. Bu durumda okuyucunun duruma uyum sağlaması gerekecektir... Web programlama dersinde, esas olarak aşağıdaki araçları kullanacağız; bunların tümü ücretsiz olarak mevcuttur:</p>
+<ul>
+  <li>XML formatını görüntüleyebilen güncel bir <b>tarayıcı</b>. Ders örnekleri Internet Explorer 6 ile test edilmiştir.
+  </li>
+  <li>güncel bir <b>JDK </b>(Java Development Kit). Ders örnekleri, JDK 1.4 ile test edilmiştir. Bu JDK, tarayıcılar için Java 1.4 eklentisini de beraberinde getirir; bu sayede tarayıcılar, JDK 1.4&#x27;ü kullanan Java uygulamalarını görüntüleyebilir.
+  </li>
+  <li>Java servlet&#x27;leri yazmak için bir <b>Java geliştirme ortamı</b>. Burada bu, JBuilder 7&#x27;dir.
+  </li>
+  <li><b>Web sunucuları</b>: Apache, PWS (Personal Web Server), Tomcat.
+    <ul>
+      <li>Apache, PERL (Practical Extracting and Reporting Language) veya PHP (Personal Home Page) ile web uygulamaları geliştirmek için kullanılacaktır.
+      </li>
+      <li>PWS, ASP (Active Server Pages) veya PHP dillerinde web uygulamaları geliştirmek için kullanılacaktır.
+      </li>
+      <li>Tomcat, Java servletleri veya JSP (Java Server Pages) sayfaları kullanılarak web uygulamaları geliştirmek için kullanılacaktır
+      </li>
+    </ul>
+  </li>
+  <li>bir <b>veritabanı yönetim uygulaması</b>: MySQL
+  </li>
+  <li><b>EasyPHP</b>: Apache web sunucusunu, PHP dilini ve SGBD MySQL&#x27;i bir araya getiren bir araç
+  </li>
+</ul>
+
+<p><span id="toc14772371" name="toc14772371" class="odt-bookmark-anchor"></span></p>
+<h3 id="811-web-sunucular-tarayclar-komut-dosyas-dilleri">8.1.1. <span style="color: #4f81bd">Web Sunucuları, Tarayıcılar, Komut Dosyası Dilleri</span></h3>
+<ul>
+  <li>Başlıca Web Sunucuları 
+    <ul>
+      <li>Apache (Linux, Windows)
+      </li>
+      <li>IIS (NT) İç Bilgi Sunucusu, PWS (Windows 9x) Kişisel Web Sunucusu
+      </li>
+    </ul>
+  </li>
+  <li>Başlıca tarayıcılar
+    <ul>
+      <li>Internet Explorer (Windows)
+      </li>
+      <li>Netscape (Linux, Windows)
+      </li>
+    </ul>
+  </li>
+  <li><b>Sunucu Tarafında Çalışan </b>Komut<b> Dosyası Dilleri</b>
+    <ul>
+      <li>VBScript (IIS, PWS)
+      </li>
+      <li>JavaScript (IIS, PWS)
+      </li>
+      <li>Perl (Apache, IIS, PWS)
+      </li>
+      <li>PHP (Apache, IIS, PWS)
+      </li>
+      <li>Java (Apache, Tomcat)
+      </li>
+      <li>Diller .NET
+      </li>
+    </ul>
+  </li>
+  <li>Tarayıcı tarafında çalışan betik dilleri
+    <ul>
+      <li>VBScript (IE)
+      </li>
+      <li>Javascript (IE, Netscape)
+      </li>
+      <li>PerlScript (IE)
+      </li>
+      <li>Java (IE, Netscape)
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p><span id="toc14772372" name="toc14772372" class="odt-bookmark-anchor"></span></p>
+<h3 id="812-araclar-nerede-bulabilirim">8.1.2. <span style="color: #4f81bd">Araçları nerede bulabilirim?</span></h3>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Netscape
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.netscape.com/ (indirme bağlantısı)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Internet Explorer
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com/windows/ie/default.asp</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>PHP
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.php.net</b></div><div style="margin:0 0 0.5em 0"><b>http://www.php.net/downloads.php (Windows İkili Dosyaları)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>PERL
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.activestate.com http://www.activestate.com/Products/</b></div><div style="margin:0 0 0.5em 0"><b>http://www.activestate.com/Products/ActivePerl/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Vbscript, Javascript
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://msdn.microsoft.com/scripting (Windows Script bağlantısını takip edin)</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>JAVA
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://java.sun.com/</b></div><div style="margin:0 0 0.5em 0"><b>http://java.sun.com/downloads.html (JSE)</b></div><div style="margin:0 0 0.5em 0"><b>http://java.sun.com/j2se/1.4/download.html</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Apache
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.apache.org/</b></div><div style="margin:0 0 0.5em 0"><b>http://www.apache.org/dist/httpd/binaries/win32/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>PWS
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>NT 4.0 Option pack for Windows 95</b></div><div style="margin:0 0 0.5em 0"><b>Windows 98 için CD paketinde yer alır</b></div><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com/ntserver/nts/downloads/recommended/NT4OptPk/win95.asp</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>IIS 
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>(windows NT/2000)
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.microsoft.com</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://jakarta.apache.org/tomcat/</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>JBuilder
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.borland.com/jbuilder/</b></div><div style="margin:0 0 0.5em 0"><b>http://www.borland.com/products/downloads/download_jbuilder.html</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>EasyPHP
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>http://www.easyphp.org/</b></div><div style="margin:0 0 0.5em 0"><b>http://www.easyphp.org/telechargements.php3</b></div></td></tr></table>
+
+<p><span id="toc14772373" name="toc14772373" class="odt-bookmark-anchor"></span></p>
+<h3 id="813-easyphp">8.1.3. <span style="color: #4f81bd">EasyPHP</span></h3>
+<p>Bu uygulama, aynı pakette aşağıdakileri bir araya getirmesi açısından oldukça kullanışlıdır:</p>
+<ul>
+  <li>Apache web sunucusu (1.3.x)
+  </li>
+  <li>PHP dili (4.x)
+  </li>
+  <li>SGBD MySQL (3.23.x)
+  </li>
+  <li>MySQL yönetim aracı: PhpMyAdmin
+  </li>
+</ul>
+
+<p>Kurulum uygulaması şu şekilde görünür:</p>
+<p><img src="images/100000000000020A0000005234161DCB.png" width="522" height="82" style="width:13.811cm;height:2.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000020A0000005234161DCB.png" /></p>
+<p>EasyPHP&#x27;in kurulumu sorunsuz gerçekleşir ve dosya sisteminde bir dizin yapısı oluşturulur:</p>
+<p><img src="images/10000000000001B600000146978AB819.png" width="438" height="326" style="width:11.589cm;height:8.625cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B600000146978AB819.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>easyphp.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">uygulamanın yürütülebilir dosyası</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>apache
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache sunucusunun dizin yapısı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>mysql
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">SGBD MySQL dizin yapısı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>phpmyadmin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">phpMyAdmin uygulamasının dizin yapısı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>php
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">php dizin yapısı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>www
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">EasyPHP Apache sunucusu tarafından sunulan web sayfalarının dizin yapısının kökü</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>cgi-bin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache sunucusu için CGI komut dosyalarını yerleştirebileceğiniz dizin yapısı</div></td></tr></table>
+
+<p>EasyPHP&#x27;in en önemli avantajı, uygulamanın önceden yapılandırılmış olarak gelmesidir. Böylece Apache, PHP ve MySQL, birbirleriyle uyumlu çalışacak şekilde önceden yapılandırılmıştır. Programlar menüsündeki bağlantısı üzerinden <em>EasyPhp</em> çalıştırıldığında, ekranın sağ alt köşesinde bir simge belirir.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015400000048716652DD.png" width="340" height="72" style="display:inline-block; margin:4px;width:8.996cm;height:1.905cm;" class="odt-zoomable" data-zoom-src="images/100000000000015400000048716652DD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000890000001D341042E0.png" width="137" height="29" style="display:inline-block; margin:4px;width:3.625cm;height:0.767cm;" class="odt-zoomable" data-zoom-src="images/10000000000000890000001D341042E0.png" /></td></tr></table>
+
+<p><em>Apache</em> web sunucusu ve <em>MySQL</em> veritabanı çalışır durumdaysa, kırmızı noktalı E harfi yanıp sönmelidir. Bu simgeye farenin sağ tuşuyla tıklandığında, aşağıdaki menü seçeneklerine erişilir:</p>
+<p><img src="images/100000000000006E000000A9539191D3.png" width="110" height="169" style="width:2.91cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000006E000000A9539191D3.png" /></p>
+<p><em>Administration</em> seçeneği, ayarlamalar ve işlevsellik testleri yapılmasına olanak tanır:</p>
+<p><img src="images/10000000000002DF0000016D6CB044FE.png" width="680" height="338" style="width:17.992cm;height:8.931cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DF0000016D6CB044FE.png" /></p>
+<p><span id="toc14772374" name="toc14772374" class="odt-bookmark-anchor"></span></p>
+<h4 id="8131-yonetim-php">8.1.3.1. <span style="color: #4f81bd">Yönetim PHP</span></h4>
+<p><strong>&quot;php bilgileri&quot;</strong> düğmesi, Apache-PHP ikilisinin düzgün çalışıp çalışmadığını kontrol etmenizi sağlar: PHP adlı bir bilgi sayfası görüntülenmelidir:</p>
+<p><img src="images/10000000000002DF000001573392C759.png" width="680" height="317" style="width:17.992cm;height:8.387cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DF000001573392C759.png" /></p>
+<p><strong>&quot;Eklentiler&quot;</strong> düğmesi, PHP için yüklü olan eklentilerin listesini gösterir. Bunlar aslında işlev kütüphaneleridir.</p>
+<p><img src="images/1000000000000189000000DF999A8FC1.png" width="393" height="223" style="width:10.398cm;height:5.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000189000000DF999A8FC1.png" /></p>
+<p>Yukarıdaki ekran örneğinde, MySQL veritabanını kullanmak için gerekli işlevlerin mevcut olduğu görülmektedir.</p>
+<p><strong>Ayarlar</strong> düğmesi, <em>login/motdepasse</em> veritabanı yöneticisinin MySQL bilgilerini gösterir.</p>
+<p><img src="images/100000000000012E0000004DC39428BD.png" width="302" height="77" style="width:7.99cm;height:2.037cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012E0000004DC39428BD.png" /></p>
+<p>MySQL veritabanının kullanımı bu kısa tanıtımın kapsamını aşmaktadır, ancak burada veritabanı yöneticisi için bir şifre belirlenmesi gerektiği açıktır. </p>
+<p><span id="toc14772375" name="toc14772375" class="odt-bookmark-anchor"></span></p>
+<h4 id="8132-apache-yonetimi">8.1.3.2. <span style="color: #4f81bd">Apache Yönetimi</span></h4>
+<p>Yine EasyPHP yönetim sayfasında, <strong>“takma adlarınız”</strong> bağlantısı, bir dizine bağlı takma adlar tanımlamanıza olanak tanır. Bu, web sayfalarını easyPhp dizin yapısındaki www dizini dışındaki yerlere yerleştirmenize olanak tanır.</p>
+<p><img src="images/10000000000002D10000010047855AB1.png" width="680" height="242" style="width:17.992cm;height:6.391cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D10000010047855AB1.png" /></p>
+<p>Yukarıdaki sayfaya aşağıdaki bilgileri girersek:</p>
+<p><img src="images/10000000000001F70000005F1EE8B944.png" width="503" height="95" style="width:13.309cm;height:2.514cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F70000005F1EE8B944.png" /></p>
+<p>ve <em>valider</em> düğmesini kullanırsak, <em>&lt;easyphp&gt;\apache\conf\httpd.conf</em> dosyasına aşağıdaki satırlar eklenir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>    <span class="n">Alias</span> <span class="o">/</span><span class="n">st</span><span class="o">/</span> <span class="s2">&quot;e:/data/serge/web/&quot;</span>
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>
+<a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>    <span class="o">&lt;</span><span class="n">Directory</span> <span class="s2">&quot;e:/data/serge/web&quot;</span><span class="o">&gt;</span>
+<a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>        <span class="n">Options</span> <span class="n">FollowSymLinks</span> <span class="n">Indexes</span>
+<a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>        <span class="n">AllowOverride</span> <span class="kc">None</span>
+<a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>        <span class="n">Order</span> <span class="n">deny</span><span class="p">,</span><span class="n">allow</span>
+<a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>        <span class="n">allow</span> <span class="kn">from</span><span class="w"> </span><span class="mf">127.0.0.1</span>
+<a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>        <span class="n">deny</span> <span class="kn">from</span><span class="w"> </span><span class="nn">all</span>
+<a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>    <span class="o">&lt;/</span><span class="n">Directory</span><span class="o">&gt;</span>
+</code></pre></div>
+<p><em>&lt;easyphp&gt;,</em> EasyPHP&#x27;in kurulum dizinini belirtir. <em>httpd.conf</em> ise Apache sunucusunun yapılandırma dosyasıdır. Dolayısıyla, bu dosyayı doğrudan düzenleyerek de aynı işlemi gerçekleştirebilirsiniz. <em>httpd.conf</em> dosyasında yapılan bir değişiklik normalde Apache tarafından hemen dikkate alınır. Aksi takdirde, Apache&#x27;yi durdurup easyphp simgesini kullanarak yeniden başlatmanız gerekir: </p>
+<p><img src="images/100000000000006E000000A9539191D3.png" width="110" height="169" style="width:2.91cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000006E000000A9539191D3.png" /></p>
+<p>Örneğimizi tamamlamak için, artık <em>e:\data\serge\web</em> dizin yapısına web sayfaları yerleştirebiliriz: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>C:\winnt\system32&gt;dir e:\data\serge\web\html\balises.htm
+<a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>
+<a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>14/07/2002  17:02                3 767 balises.htm
+</code></pre></div>
+<p>ve <strong>st</strong> takma adını kullanarak bu sayfayı çağırabiliriz:</p>
+<p><img src="images/100000000000018800000127CABE7D97.png" width="392" height="295" style="width:10.372cm;height:7.805cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018800000127CABE7D97.png" /></p>
+<p>Bu örnekte, Apache sunucusu 81 numaralı bağlantı noktasında çalışacak şekilde yapılandırılmıştır. Varsayılan bağlantı noktası 80&#x27;dir. Bu ayar, daha önce karşılaştığımız <em>httpd.conf</em> dosyasındaki aşağıdaki satırla kontrol edilir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>Port 81
+</code></pre></div>
+<p><span id="toc14772376" name="toc14772376" class="odt-bookmark-anchor"></span></p>
+<h4 id="8133-apache-yaplandrma-dosyas-htpdconf">8.1.3.3. <span style="color: #4f81bd">Apache yapılandırma dosyası htpd.conf</span></h4>
+<p>Apache&#x27;yi biraz daha ayrıntılı bir şekilde yapılandırmak istediğimizde, <em>&lt;easyphp&gt;\apache\conf</em> klasöründe bulunan <em>httpd.conf</em> yapılandırma dosyasını &quot;elle&quot; değiştirmek zorundayız:</p>
+<p><img src="images/100000000000014E000000E6ACD5247E.png" width="334" height="230" style="width:8.837cm;height:6.085cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014E000000E6ACD5247E.png" /></p>
+<p>İşte bu yapılandırma dosyasıyla ilgili akılda tutulması gereken birkaç nokta:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>ligne(s)
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>rol</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>ServerRoot &quot;D:/Program Files/Apache Group/Apache&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache dizin yapısının bulunduğu klasörü gösterir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Port 80
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Web sunucusunun hangi bağlantı noktasında çalışacağını belirtir. Genellikle bu değer 80&#x27;dir. Bu satırı değiştirerek, web sunucusunun başka bir bağlantı noktasında çalışmasını sağlayabilirsiniz</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>ServerAdmin root@istia.univ-angers.fr
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache sunucusunun yöneticisinin e-posta adresi</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>ServerName stahe.istia.uang
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache sunucusunun &quot;çalıştığı&quot; makinenin adı</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>ServerRoot &quot;E:/Program Files/EasyPHP/apache&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache sunucusunun kurulum dizini. Yapılandırma dosyasında göreceli dosya adları geçtiğinde, bunlar bu dizine göre görelidir.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>DocumentRoot &quot;E:/Program Files/EasyPHP/www&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">sunucu tarafından sunulan web sayfalarının dizin yapısının kök dizini. Burada,<i> http://machine/rep1/fic1.html</i> URL&#x27;si <i>E:\Program Files\EasyPHP\www\rep1\fic1.html </i>dosyasına karşılık gelir</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>&lt;Directory &quot;E:/Program Files/EasyPHP/www&quot;&gt;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">önceki klasörün özelliklerini belirler</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>ErrorLog logs/error.log
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">log klasörü, yani aslında <i>&lt;ServerRoot&gt;\logs\error.log </i>: <i>E:\Program Files\EasyPHP\apache\logs\error.log</i>. Apache sunucusunun çalışmadığını fark ederseniz, bu dosyayı kontrol etmelisiniz.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>    ScriptAlias /cgi-bin/ &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><i>E:\Program Files\EasyPHP\cgi-bin</i>, CGI komut dosyalarını yerleştirebileceğiniz dizin yapısının kök dizinidir. Böylece, URL<i> http://machine/cgi-bin/rep1/script1.pl</i>, CGI <i>E:\Program Files\EasyPHP\cgi-bin\rep1\script1.pl komut dosyasının URL&#x27;si olacaktır</i>.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>&lt;Directory &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;&gt;
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">yukarıdaki klasörün özelliklerini belirler</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>LoadModule php4_module &quot;E:/Program Files/EasyPHP/php/php4apache.dll&quot;
+<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a>AddModule mod_php4.c
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache&#x27;nin PHP4 ile çalışmasını sağlayan modül yükleme satırları.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>    AddType application/x-httpd-php .phtml .pwml .php3 .php4 .php .php2 .inc
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">PHP tarafından işlenmesi gereken dosyalar olarak kabul edilecek dosya soneklerini belirler</div></td></tr></table>
+
+<p><span id="toc14772377" name="toc14772377" class="odt-bookmark-anchor"></span></p>
+<h4 id="8134-mysqlin-phpmyadmin-ile-yonetimi">8.1.3.4. <span style="color: #4f81bd">MySQL&#x27;in PhpMyAdmin ile yönetimi</span></h4>
+<p>EasyPhp yönetim sayfasında, <strong>PhpMyAdmin</strong> düğmesine tıklayın: </p>
+<p><img src="images/100000000000032D0000015989006742.png" width="680" height="289" style="width:17.979cm;height:7.634cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000032D0000015989006742.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><i>Accueil</i> altındaki açılır liste, mevcut veritabanlarını görüntülemenizi sağlar.</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000008A000000A9290338B1.png" width="138" height="169" style="display:inline-block; margin:4px;width:3.651cm;height:4.471cm;" class="odt-zoomable" data-zoom-src="images/100000000000008A000000A9290338B1.png" /></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Parantez içindeki sayı, tablo sayısını gösterir. Bir veritabanı seçildiğinde, o veritabanındaki tablolar görüntülenir:</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000086000000EC977ACD13.png" width="134" height="236" style="display:inline-block; margin:4px;width:3.545cm;height:6.244cm;" class="odt-zoomable" data-zoom-src="images/1000000000000086000000EC977ACD13.png" /></td></tr></table>
+
+<p>Web sayfası, veritabanı üzerinde bir dizi işlem yapma imkanı sunar:</p>
+<p><img src="images/10000000000002B50000010B3AC00C67.png" width="680" height="262" style="width:17.992cm;height:6.932cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002B50000010B3AC00C67.png" /></p>
+<p><em>user</em>&#x27;teki <em>Afficher</em> bağlantısına tıklandığında:</p>
+<p><img src="images/100000000000021A0000011EC1D790F4.png" width="538" height="286" style="width:14.235cm;height:7.567cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021A0000011EC1D790F4.png" /></p>
+<p>Burada tek bir kullanıcı vardır: root, ki bu da MySQL&#x27;in yöneticisidir. <em>Modifier</em> bağlantısını takip ederek, şu anda boş olan şifresini değiştirebiliriz; ancak bu, bir yönetici için tavsiye edilmez.</p>
+<p>Zengin özelliklere sahip ve birkaç sayfa boyunca ele alınmayı hak eden <em>PhpMyAdmin</em> hakkında daha fazla ayrıntıya girmeyeceğiz.</p>
+<p><span id="toc14772378" name="toc14772378" class="odt-bookmark-anchor"></span></p>
+<h3 id="814-php">8.1.4. <span style="color: #4f81bd">PHP</span></h3>
+<p>PHP&#x27;i EasyPhp uygulaması aracılığıyla nasıl elde edeceğimizi gördük. PHP&#x27;i doğrudan elde etmek için <strong>http://www.php.net</strong> sitesine gidin<strong>.</strong></p>
+<p>PHP yalnızca web ortamında kullanılmaz. Windows&#x27;ta bir komut dosyası dili olarak da kullanılabilir. Aşağıdaki komut dosyasını oluşturun ve <em>date.php</em> adıyla kaydedin:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>&lt;?
+<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>   // saati gösteren PHP betiği
+<a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a>  $maintenant=date(&quot;j/m/y, H:i:s&quot;,time());
+<a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>  echo &quot;Nous sommes le $maintenant&quot;;
+<a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a>?&gt;
+</code></pre></div>
+<p>DOS penceresinde, date.php dizinine gidin ve dosyayı çalıştırın<strong>:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>E:\data\serge\php\essais&gt;&quot;e:\program files\easyphp\php\php.exe&quot; date.php
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>X-Powered-By: PHP/4.2.0
+<a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a>Content-type: text/html
+<a id="__codelineno-36-4" name="__codelineno-36-4" href="#__codelineno-36-4"></a>
+<a id="__codelineno-36-5" name="__codelineno-36-5" href="#__codelineno-36-5"></a>Nous sommes le 18/07/02, 09:31:01
+</code></pre></div>
+<p><span id="toc14772379" name="toc14772379" class="odt-bookmark-anchor"></span></p>
+<h3 id="815-perl">8.1.5. <span style="color: #4f81bd">PERL</span></h3>
+<p>Internet Explorer&#x27;ın önceden yüklenmiş olması tercih edilir. Eğer yüklüyse, Active Perl onu, PERL sayfalarındaki HTML komut dosyalarını kabul edecek şekilde yapılandıracaktır; bu komut dosyaları, IE tarafından istemci tarafında çalıştırılacaktır. Active Perl&#x27;in web sitesi URL <strong>http://www.activestate.comA</strong> adresindedir. Kurulum sırasında, PERL, <strong>&lt;perl&gt;</strong> adını vereceğimiz bir dizine kurulacaktır. Bu dizin aşağıdaki dizin yapısını içerir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>DEISL1   ISU        32 403  23/06/00  17:16 DeIsL1.isu
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>BIN            &lt;REP&gt;        23/06/00  17:15 bin
+<a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a>LIB            &lt;REP&gt;        23/06/00  17:15 lib
+<a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>HTML           &lt;REP&gt;        23/06/00  17:15 html
+<a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>EG             &lt;REP&gt;        23/06/00  17:15 eg
+<a id="__codelineno-37-6" name="__codelineno-37-6" href="#__codelineno-37-6"></a>SITE           &lt;REP&gt;        23/06/00  17:15 site
+<a id="__codelineno-37-7" name="__codelineno-37-7" href="#__codelineno-37-7"></a>HTMLHELP       &lt;REP&gt;        28/06/00  18:37 htmlhelp
+</code></pre></div>
+<p><em>perl.exe</em> yürütülebilir dosyası <strong>&lt;perl&gt;\bin</strong> dizininde bulunur. Perl, Windows ve Unix altında çalışan bir betik dilidir. Ayrıca WEB programlamasında da kullanılır. İlk betiğimizi yazalım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="err">#</span><span class="w"> </span><span class="nx">saati</span><span class="w"> </span><span class="nx">gösteren</span><span class="w"> </span><span class="nx">PERL</span><span class="w"> </span><span class="nx">betiği</span>
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a><span class="err">#</span><span class="w"> </span><span class="nx">modüller</span>
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a><span class="nx">use</span><span class="w"> </span><span class="nx">strict</span><span class="p">;</span>
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a>
+<a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a><span class="err">#</span><span class="w"> </span><span class="nx">program</span>
+<a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a><span class="nx">my</span><span class="w"> </span><span class="p">(</span><span class="nx">$secondes</span><span class="p">,</span><span class="nx">$minutes</span><span class="p">,</span><span class="nx">$heure</span><span class="p">)</span><span class="o">=</span><span class="nx">localtime</span><span class="p">(</span><span class="nx">time</span><span class="p">);</span>
+<a id="__codelineno-38-8" name="__codelineno-38-8" href="#__codelineno-38-8"></a><span class="nx">print</span><span class="w"> </span><span class="s2">&quot;Il est $heure:$minutes:$secondes\n&quot;</span><span class="p">;</span>
+</code></pre></div>
+<p>Bu komut dosyasını <em>heure.pl adında</em> bir dosyaya kaydedin. DOS penceresini açın, önceki komut dosyasının bulunduğu dizine gidin ve komut dosyasını çalıştırın:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">E:\data\serge\Perl\Essais&gt;e:\perl\bin\perl.exe heure.pl</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Il est 9:34:21<span style="font-style:italic"></span></span></span>
+</code></pre></div>
+
+<p><span id="toc14772380" name="toc14772380" class="odt-bookmark-anchor"></span></p>
+<h3 id="816-vbscript-javascript-perlscript">8.1.6. <span style="color: #4f81bd">Vbscript, Javascript, Perlscript</span></h3>
+<p>Bu diller, Windows için komut dosyası dilleridir. Özellikle Windows altında doğrudan kullanım için, örneğin sistem yönetimi komut dosyaları yazmak amacıyla</p>
+<ul>
+  <li><i>Windows Scripting Host </i>gibi çeşitli ortamlarda çalışabilirler; özellikle Windows altında doğrudan kullanım için, örneğin
+  </li>
+  <li><i>Internet Explorer</i>. Bu durumda, HTML sayfalarında kullanılır ve bu sayfalara, yalnızca HTML diliyle elde edilemeyen bir etkileşim özelliği kazandırır.
+  </li>
+  <li><i>Internet Information Server </i>(IIS), NT/2000 üzerinde çalışan Microsoft&#x27;un web sunucusu ve Win9x üzerinde çalışan eşdeğeri <i>Personal Web Server </i>(PWS). Bu durumda, web sunucusu tarafında programlama yapmak için vbscript kullanılır; bu teknolojiye Microsoft tarafından ASP (<i>Active Server Pages</i>) adı verilmiştir.
+  </li>
+</ul>
+
+<p>Kurulum dosyasını URL adresinden indirin: <em>http://msdn.microsoft.com/scripting</em> ve <em>Windows Script</em> bağlantılarını takip edin. Kurulan bileşenler:</p>
+<ul>
+  <li><i>Windows Scripting Host </i>konteyneri; bu konteyner, Vbscript ve Javascript gibi çeşitli betik dillerinin yanı sıra Active Perl ile birlikte gelen PerlScript gibi diğer dillerin de kullanılmasını sağlar.
+  </li>
+  <li>bir VBscript yorumlayıcısı
+  </li>
+  <li>bir Javascript yorumlayıcısı
+  </li>
+</ul>
+
+<p>Şimdi birkaç hızlı test yapalım. Aşağıdaki <em>vbscript</em> programını oluşturalım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="c1">&#39; bir sınıf</span>
+<a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a><span class="kd">class</span><span class="w"> </span><span class="nc">personne</span>
+<a id="__codelineno-39-3" name="__codelineno-39-3" href="#__codelineno-39-3"></a><span class="w">  </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">nom</span>
+<a id="__codelineno-39-4" name="__codelineno-39-4" href="#__codelineno-39-4"></a><span class="w">  </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">age</span>
+<a id="__codelineno-39-5" name="__codelineno-39-5" href="#__codelineno-39-5"></a><span class="k">End</span><span class="w"> </span><span class="k">class</span>
+<a id="__codelineno-39-6" name="__codelineno-39-6" href="#__codelineno-39-6"></a>
+<a id="__codelineno-39-7" name="__codelineno-39-7" href="#__codelineno-39-7"></a><span class="c1">&#39; kişi nesnesinin oluşturulması</span>
+<a id="__codelineno-39-8" name="__codelineno-39-8" href="#__codelineno-39-8"></a><span class="k">Set</span><span class="w"> </span><span class="n">p1</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">personne</span>
+<a id="__codelineno-39-9" name="__codelineno-39-9" href="#__codelineno-39-9"></a><span class="k">With</span><span class="w"> </span><span class="n">p1</span>
+<a id="__codelineno-39-10" name="__codelineno-39-10" href="#__codelineno-39-10"></a><span class="w">  </span><span class="p">.</span><span class="n">nom</span><span class="o">=</span><span class="s2">&quot;dupont&quot;</span>
+<a id="__codelineno-39-11" name="__codelineno-39-11" href="#__codelineno-39-11"></a><span class="w">  </span><span class="p">.</span><span class="n">age</span><span class="o">=</span><span class="mi">18</span>
+<a id="__codelineno-39-12" name="__codelineno-39-12" href="#__codelineno-39-12"></a><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+<a id="__codelineno-39-13" name="__codelineno-39-13" href="#__codelineno-39-13"></a>
+<a id="__codelineno-39-14" name="__codelineno-39-14" href="#__codelineno-39-14"></a><span class="c1">&#39; p1 kişisinin özelliklerini görüntüleme</span>
+<a id="__codelineno-39-15" name="__codelineno-39-15" href="#__codelineno-39-15"></a><span class="k">With</span><span class="w"> </span><span class="n">p1</span>
+<a id="__codelineno-39-16" name="__codelineno-39-16" href="#__codelineno-39-16"></a><span class="w">  </span><span class="n">wscript</span><span class="p">.</span><span class="n">echo</span><span class="w"> </span><span class="s2">&quot;nom=&quot;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">.</span><span class="n">nom</span>
+<a id="__codelineno-39-17" name="__codelineno-39-17" href="#__codelineno-39-17"></a><span class="w">  </span><span class="n">wscript</span><span class="p">.</span><span class="n">echo</span><span class="w"> </span><span class="s2">&quot;age=&quot;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="p">.</span><span class="n">age</span>
+<a id="__codelineno-39-18" name="__codelineno-39-18" href="#__codelineno-39-18"></a><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+</code></pre></div>
+<p>Bu program nesneler kullanır. Adını <em>objets.vbs</em> olarak belirleyelim (vbs uzantısı bir vbscript dosyasını belirtir). Programın bulunduğu dizine gidelim ve programı çalıştıralım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>E:\data\serge\windowsScripting\vbscript\poly\objets&gt;cscript objets.vbs
+<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-40-3" name="__codelineno-40-3" href="#__codelineno-40-3"></a>Copyright (C) Microsoft Corporation 1996-2001. All rights reserved.
+<a id="__codelineno-40-4" name="__codelineno-40-4" href="#__codelineno-40-4"></a>
+<a id="__codelineno-40-5" name="__codelineno-40-5" href="#__codelineno-40-5"></a>nom=dupont
+<a id="__codelineno-40-6" name="__codelineno-40-6" href="#__codelineno-40-6"></a>age=18
+</code></pre></div>
+<p>Şimdi, dizileri kullanan aşağıdaki JavaScript programını yazalım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>// bir varyant içindeki dizi
+<a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a>// boş dizi
+<a id="__codelineno-41-3" name="__codelineno-41-3" href="#__codelineno-41-3"></a>tableau=new Array();
+<a id="__codelineno-41-4" name="__codelineno-41-4" href="#__codelineno-41-4"></a>affiche(tableau);
+<a id="__codelineno-41-5" name="__codelineno-41-5" href="#__codelineno-41-5"></a>// dinamik olarak büyüyen dizi
+<a id="__codelineno-41-6" name="__codelineno-41-6" href="#__codelineno-41-6"></a>for(i=0;i<span class="p">&lt;</span><span class="nt">3</span><span class="err">;</span><span class="na">i</span><span class="err">++){</span>
+<a id="__codelineno-41-7" name="__codelineno-41-7" href="#__codelineno-41-7"></a>  <span class="na">tableau</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">);</span>
+<a id="__codelineno-41-8" name="__codelineno-41-8" href="#__codelineno-41-8"></a><span class="err">}</span>
+<a id="__codelineno-41-9" name="__codelineno-41-9" href="#__codelineno-41-9"></a><span class="err">//</span> <span class="na">tablonun</span> <span class="na">görüntülenmesi</span>
+<a id="__codelineno-41-10" name="__codelineno-41-10" href="#__codelineno-41-10"></a><span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">);</span>
+<a id="__codelineno-41-11" name="__codelineno-41-11" href="#__codelineno-41-11"></a><span class="err">//</span> <span class="na">yine</span>
+<a id="__codelineno-41-12" name="__codelineno-41-12" href="#__codelineno-41-12"></a><span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">3;i&lt;6;i++){</span>
+<a id="__codelineno-41-13" name="__codelineno-41-13" href="#__codelineno-41-13"></a>  <span class="na">tableau</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">);</span>
+<a id="__codelineno-41-14" name="__codelineno-41-14" href="#__codelineno-41-14"></a><span class="err">}</span>
+<a id="__codelineno-41-15" name="__codelineno-41-15" href="#__codelineno-41-15"></a><span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">);</span>
+<a id="__codelineno-41-16" name="__codelineno-41-16" href="#__codelineno-41-16"></a>
+<a id="__codelineno-41-17" name="__codelineno-41-17" href="#__codelineno-41-17"></a><span class="err">//</span> <span class="na">çok</span> <span class="na">boyutlu</span> <span class="na">tablolar</span>
+<a id="__codelineno-41-18" name="__codelineno-41-18" href="#__codelineno-41-18"></a><span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">-----------------------------</span><span class="err">&quot;);</span>
+<a id="__codelineno-41-19" name="__codelineno-41-19" href="#__codelineno-41-19"></a>
+<a id="__codelineno-41-20" name="__codelineno-41-20" href="#__codelineno-41-20"></a><span class="na">tableau2</span><span class="o">=</span><span class="s">new</span> <span class="na">Array</span><span class="err">();</span>
+<a id="__codelineno-41-21" name="__codelineno-41-21" href="#__codelineno-41-21"></a><span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;3;i++){</span>
+<a id="__codelineno-41-22" name="__codelineno-41-22" href="#__codelineno-41-22"></a>  <span class="na">tableau2</span><span class="err">.</span><span class="na">push</span><span class="err">(</span><span class="na">new</span> <span class="na">Array</span><span class="err">());</span>
+<a id="__codelineno-41-23" name="__codelineno-41-23" href="#__codelineno-41-23"></a>  <span class="na">for</span><span class="err">(</span><span class="na">j</span><span class="o">=</span><span class="s">0;j&lt;4;j++){</span>
+<a id="__codelineno-41-24" name="__codelineno-41-24" href="#__codelineno-41-24"></a>    <span class="na">tableau2</span><span class="err">[</span><span class="na">i</span><span class="err">].</span><span class="na">push</span><span class="err">(</span><span class="na">i</span><span class="err">*</span><span class="na">10</span><span class="err">+</span><span class="na">j</span><span class="err">);</span>
+<a id="__codelineno-41-25" name="__codelineno-41-25" href="#__codelineno-41-25"></a>  <span class="err">}//</span><span class="na">for</span> <span class="na">j</span>
+<a id="__codelineno-41-26" name="__codelineno-41-26" href="#__codelineno-41-26"></a><span class="err">}//</span> <span class="na">for</span> <span class="na">i</span>
+<a id="__codelineno-41-27" name="__codelineno-41-27" href="#__codelineno-41-27"></a><span class="na">affiche2</span><span class="err">(</span><span class="na">tableau2</span><span class="err">);</span>
+<a id="__codelineno-41-28" name="__codelineno-41-28" href="#__codelineno-41-28"></a>
+<a id="__codelineno-41-29" name="__codelineno-41-29" href="#__codelineno-41-29"></a><span class="err">//</span> <span class="na">son</span>
+<a id="__codelineno-41-30" name="__codelineno-41-30" href="#__codelineno-41-30"></a><span class="na">WScript</span><span class="err">.</span><span class="na">quit</span><span class="err">(</span><span class="na">0</span><span class="err">);</span>
+<a id="__codelineno-41-31" name="__codelineno-41-31" href="#__codelineno-41-31"></a>
+<a id="__codelineno-41-32" name="__codelineno-41-32" href="#__codelineno-41-32"></a><span class="err">//</span> <span class="na">---------------------------------------------------------</span>
+<a id="__codelineno-41-33" name="__codelineno-41-33" href="#__codelineno-41-33"></a><span class="na">function</span> <span class="na">affiche</span><span class="err">(</span><span class="na">tableau</span><span class="err">){</span>
+<a id="__codelineno-41-34" name="__codelineno-41-34" href="#__codelineno-41-34"></a>  <span class="err">//</span> <span class="na">tablo</span> <span class="na">görüntüleme</span>
+<a id="__codelineno-41-35" name="__codelineno-41-35" href="#__codelineno-41-35"></a>  <span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;tableau.length;i++){</span>
+<a id="__codelineno-41-36" name="__codelineno-41-36" href="#__codelineno-41-36"></a>    <span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">tableau</span><span class="err">[&quot;</span> <span class="err">+</span> <span class="na">i</span> <span class="err">+</span> <span class="err">&quot;]=&quot;</span> <span class="err">+</span> <span class="na">tableau</span><span class="err">[</span><span class="na">i</span><span class="err">]);</span>
+<a id="__codelineno-41-37" name="__codelineno-41-37" href="#__codelineno-41-37"></a>  <span class="err">}//</span><span class="na">for</span>
+<a id="__codelineno-41-38" name="__codelineno-41-38" href="#__codelineno-41-38"></a><span class="err">}//</span><span class="na">işlev</span>
+<a id="__codelineno-41-39" name="__codelineno-41-39" href="#__codelineno-41-39"></a>
+<a id="__codelineno-41-40" name="__codelineno-41-40" href="#__codelineno-41-40"></a><span class="err">//</span> <span class="na">---------------------------------------------------------</span>
+<a id="__codelineno-41-41" name="__codelineno-41-41" href="#__codelineno-41-41"></a><span class="na">function</span> <span class="na">affiche2</span><span class="err">(</span><span class="na">tableau</span><span class="err">){</span>
+<a id="__codelineno-41-42" name="__codelineno-41-42" href="#__codelineno-41-42"></a>  <span class="err">//</span> <span class="na">tablo</span> <span class="na">görüntüleme</span>
+<a id="__codelineno-41-43" name="__codelineno-41-43" href="#__codelineno-41-43"></a>  <span class="na">for</span><span class="err">(</span><span class="na">i</span><span class="o">=</span><span class="s">0;i&lt;tableau.length;i++){</span>
+<a id="__codelineno-41-44" name="__codelineno-41-44" href="#__codelineno-41-44"></a>    <span class="na">for</span><span class="err">(</span><span class="na">j</span><span class="o">=</span><span class="s">0;j&lt;tableau[i].length;j++){</span>
+<a id="__codelineno-41-45" name="__codelineno-41-45" href="#__codelineno-41-45"></a>      <span class="na">WScript</span><span class="err">.</span><span class="na">echo</span><span class="err">(&quot;</span><span class="na">tableau</span><span class="err">[&quot;</span> <span class="err">+</span> <span class="na">i</span> <span class="err">+</span> <span class="err">&quot;,&quot;</span> <span class="err">+</span> <span class="na">j</span> <span class="err">+</span> <span class="err">&quot;]=&quot;</span> <span class="err">+</span> <span class="na">tableau</span><span class="err">[</span><span class="na">i</span><span class="err">][</span><span class="na">j</span><span class="err">]);</span>
+<a id="__codelineno-41-46" name="__codelineno-41-46" href="#__codelineno-41-46"></a>    <span class="err">}//</span> <span class="na">for</span> <span class="na">j</span>
+<a id="__codelineno-41-47" name="__codelineno-41-47" href="#__codelineno-41-47"></a>  <span class="err">}//</span><span class="na">for</span> <span class="na">i</span>
+<a id="__codelineno-41-48" name="__codelineno-41-48" href="#__codelineno-41-48"></a><span class="err">}//</span><span class="na">işlevi</span>
+</code></pre></div>
+<p>Bu program tablolar kullanır. Adını <em>tableaux.js</em> olarak belirleyelim (js son eki, bir javascript dosyasını belirtir). Programın bulunduğu dizine gidelim ve programı çalıştıralım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>E:\data\serge\windowsScripting\javascript\poly\tableaux&gt;cscript tableaux.js
+<a id="__codelineno-42-2" name="__codelineno-42-2" href="#__codelineno-42-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-42-3" name="__codelineno-42-3" href="#__codelineno-42-3"></a>Copyright (C) Microsoft Corporation 1996-2001. Tous droits réservés.
+<a id="__codelineno-42-4" name="__codelineno-42-4" href="#__codelineno-42-4"></a>
+<a id="__codelineno-42-5" name="__codelineno-42-5" href="#__codelineno-42-5"></a>tableau[0]=0
+<a id="__codelineno-42-6" name="__codelineno-42-6" href="#__codelineno-42-6"></a>tableau[1]=10
+<a id="__codelineno-42-7" name="__codelineno-42-7" href="#__codelineno-42-7"></a>tableau[2]=20
+<a id="__codelineno-42-8" name="__codelineno-42-8" href="#__codelineno-42-8"></a>tableau[0]=0
+<a id="__codelineno-42-9" name="__codelineno-42-9" href="#__codelineno-42-9"></a>tableau[1]=10
+<a id="__codelineno-42-10" name="__codelineno-42-10" href="#__codelineno-42-10"></a>tableau[2]=20
+<a id="__codelineno-42-11" name="__codelineno-42-11" href="#__codelineno-42-11"></a>tableau[3]=30
+<a id="__codelineno-42-12" name="__codelineno-42-12" href="#__codelineno-42-12"></a>tableau[4]=40
+<a id="__codelineno-42-13" name="__codelineno-42-13" href="#__codelineno-42-13"></a>tableau[5]=50
+<a id="__codelineno-42-14" name="__codelineno-42-14" href="#__codelineno-42-14"></a>-----------------------------
+<a id="__codelineno-42-15" name="__codelineno-42-15" href="#__codelineno-42-15"></a>tableau[0,0]=0
+<a id="__codelineno-42-16" name="__codelineno-42-16" href="#__codelineno-42-16"></a>tableau[0,1]=1
+<a id="__codelineno-42-17" name="__codelineno-42-17" href="#__codelineno-42-17"></a>tableau[0,2]=2
+<a id="__codelineno-42-18" name="__codelineno-42-18" href="#__codelineno-42-18"></a>tableau[0,3]=3
+<a id="__codelineno-42-19" name="__codelineno-42-19" href="#__codelineno-42-19"></a>tableau[1,0]=10
+<a id="__codelineno-42-20" name="__codelineno-42-20" href="#__codelineno-42-20"></a>tableau[1,1]=11
+<a id="__codelineno-42-21" name="__codelineno-42-21" href="#__codelineno-42-21"></a>tableau[1,2]=12
+<a id="__codelineno-42-22" name="__codelineno-42-22" href="#__codelineno-42-22"></a>tableau[1,3]=13
+<a id="__codelineno-42-23" name="__codelineno-42-23" href="#__codelineno-42-23"></a>tableau[2,0]=20
+<a id="__codelineno-42-24" name="__codelineno-42-24" href="#__codelineno-42-24"></a>tableau[2,1]=21
+<a id="__codelineno-42-25" name="__codelineno-42-25" href="#__codelineno-42-25"></a>tableau[2,2]=22
+<a id="__codelineno-42-26" name="__codelineno-42-26" href="#__codelineno-42-26"></a>tableau[2,3]=23
+</code></pre></div>
+<p>Son olarak, Perlscript ile bir örnek daha verelim. Perlscript&#x27;e erişebilmek için Active Perl&#x27;in kurulu olması gerekir.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>&lt;job id=&quot;PERL1&quot;&gt;
+<a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>  &lt;script language=&quot;PerlScript&quot;&gt;
+<a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a>       # klasik Perl
+<a id="__codelineno-43-4" name="__codelineno-43-4" href="#__codelineno-43-4"></a>    %dico=(&quot;maurice&quot;=&gt;&quot;juliette&quot;,&quot;philippe&quot;=&gt;&quot;marianne&quot;);
+<a id="__codelineno-43-5" name="__codelineno-43-5" href="#__codelineno-43-5"></a>    <span class="ni">@cles</span>= keys %dico;
+<a id="__codelineno-43-6" name="__codelineno-43-6" href="#__codelineno-43-6"></a>    for ($i=0;$i&lt;=$#anahtarlar;$i++){
+<a id="__codelineno-43-7" name="__codelineno-43-7" href="#__codelineno-43-7"></a>        $cle=$cles[$i];
+<a id="__codelineno-43-8" name="__codelineno-43-8" href="#__codelineno-43-8"></a>      $valeur=$dico{$cle};
+<a id="__codelineno-43-9" name="__codelineno-43-9" href="#__codelineno-43-9"></a>        $WScript-&gt;echo (&quot;clé=&quot;.$cle.&quot;, valeur=&quot;.$valeur);
+<a id="__codelineno-43-10" name="__codelineno-43-10" href="#__codelineno-43-10"></a>    }
+<a id="__codelineno-43-11" name="__codelineno-43-11" href="#__codelineno-43-11"></a>     # Windows Script nesnelerini kullanan Perl betiği
+<a id="__codelineno-43-12" name="__codelineno-43-12" href="#__codelineno-43-12"></a>    $dico=$WScript-&gt;CreateObject(&quot;Scripting.Dictionary&quot;);
+<a id="__codelineno-43-13" name="__codelineno-43-13" href="#__codelineno-43-13"></a>    $dico-&gt;add(&quot;maurice&quot;,&quot;juliette&quot;);
+<a id="__codelineno-43-14" name="__codelineno-43-14" href="#__codelineno-43-14"></a>    $dico-&gt;add(&quot;philippe&quot;,&quot;marianne&quot;);
+<a id="__codelineno-43-15" name="__codelineno-43-15" href="#__codelineno-43-15"></a>    $WScript-&gt;echo($dico-&gt;item(&quot;maurice&quot;));
+<a id="__codelineno-43-16" name="__codelineno-43-16" href="#__codelineno-43-16"></a>    $WScript-&gt;echo($dico-&gt;item(&quot;philippe&quot;));    
+<a id="__codelineno-43-17" name="__codelineno-43-17" href="#__codelineno-43-17"></a>  &lt;/script&gt;
+<a id="__codelineno-43-18" name="__codelineno-43-18" href="#__codelineno-43-18"></a>&lt;/job&gt;
+</code></pre></div>
+<p>Bu program, iki sözlüğün oluşturulmasını ve kullanımını gösterir: biri klasik Perl tarzında, diğeri ise Windows Script&#x27;in <em>Scripting Dictionary</em> nesnesiyle. Bu kodu <em>dico.wsf</em> dosyasına kaydedelim (wsf, Windows Script dosyalarının uzantısıdır). Programın bulunduğu klasöre gidelim ve programı çalıştıralım:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>E:\data\serge\windowsScripting\perlscript\essais&gt;cscript dico.wsf
+<a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>Microsoft (R) Windows Script Host Version 5.6
+<a id="__codelineno-44-3" name="__codelineno-44-3" href="#__codelineno-44-3"></a>Copyright (C) Microsoft Corporation 1996-2001. Tous droits réservés.
+<a id="__codelineno-44-4" name="__codelineno-44-4" href="#__codelineno-44-4"></a>
+<a id="__codelineno-44-5" name="__codelineno-44-5" href="#__codelineno-44-5"></a>clé=philippe, valeur=marianne
+<a id="__codelineno-44-6" name="__codelineno-44-6" href="#__codelineno-44-6"></a>clé=maurice, valeur=juliette
+<a id="__codelineno-44-7" name="__codelineno-44-7" href="#__codelineno-44-7"></a>juliette
+<a id="__codelineno-44-8" name="__codelineno-44-8" href="#__codelineno-44-8"></a>marianne
+</code></pre></div>
+<p>Perlscript, içinde çalıştığı kapsayıcının nesnelerini kullanabilir. Burada bunlar Windows Script kapsayıcısının nesneleriydi. Web programlama bağlamında, VBscript, Javascript ve Perlscript komut dosyaları, ya tarayıcı içinde IE ya da bir sunucu içinde PWS veya IIS olarak çalıştırılabilir. Komut dosyası biraz karmaşıksa, daha önce görüldüğü gibi, onu web ortamı dışında, Windows Script kapsayıcısı içinde test etmek akıllıca olabilir. Bu şekilde, yalnızca tarayıcıya veya sunucuya özgü nesneleri kullanmayan komut dosyası işlevlerini test etmek mümkün olacaktır. Bu kısıtlamaya rağmen, bu seçenek yine de ilgi çekicidir; çünkü web sunucuları veya tarayıcılarda çalışan komut dosyalarını hata ayıklamak genellikle oldukça zahmetlidir.</p>
+<p><span id="toc14772381" name="toc14772381" class="odt-bookmark-anchor"></span></p>
+<h3 id="817-java">8.1.7. <span style="color: #4f81bd">JAVA</span></h3>
+<p>Java, URL adresinde mevcuttur: <strong>http://www.sun.com</strong> (bu belgenin başına bakınız) ve <strong>&lt;java&gt;</strong> olarak adlandıracağımız, aşağıdaki öğeleri içeren bir dizin yapısına kurulur:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>22/05/2002  05:51       &lt;DIR&gt;          .
+<a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a>22/05/2002  05:51       &lt;DIR&gt;          ..
+<a id="__codelineno-45-3" name="__codelineno-45-3" href="#__codelineno-45-3"></a>22/05/2002  05:51       &lt;DIR&gt;          bin
+<a id="__codelineno-45-4" name="__codelineno-45-4" href="#__codelineno-45-4"></a>22/05/2002  05:51       &lt;DIR&gt;          jre
+<a id="__codelineno-45-5" name="__codelineno-45-5" href="#__codelineno-45-5"></a>07/02/2002  12:52                8 277 README.txt
+<a id="__codelineno-45-6" name="__codelineno-45-6" href="#__codelineno-45-6"></a>07/02/2002  12:52               13 853 LICENSE
+<a id="__codelineno-45-7" name="__codelineno-45-7" href="#__codelineno-45-7"></a>07/02/2002  12:52                4 516 COPYRIGHT
+<a id="__codelineno-45-8" name="__codelineno-45-8" href="#__codelineno-45-8"></a>07/02/2002  12:52               15 290 readme.html
+<a id="__codelineno-45-9" name="__codelineno-45-9" href="#__codelineno-45-9"></a>22/05/2002  05:51       &lt;DIR&gt;          lib
+<a id="__codelineno-45-10" name="__codelineno-45-10" href="#__codelineno-45-10"></a>22/05/2002  05:51       &lt;DIR&gt;          include
+<a id="__codelineno-45-11" name="__codelineno-45-11" href="#__codelineno-45-11"></a>22/05/2002  05:51       &lt;DIR&gt;          demo
+<a id="__codelineno-45-12" name="__codelineno-45-12" href="#__codelineno-45-12"></a>07/02/2002  12:52           10 377 848 src.zip
+<a id="__codelineno-45-13" name="__codelineno-45-13" href="#__codelineno-45-13"></a>11/02/2002  12:55       &lt;DIR&gt;          docs
+</code></pre></div>
+<p><strong>bin</strong> dizininde, <strong>javac.exe</strong> (Java derleyicisi) ve <strong>java.exe</strong> (Java sanal makinesi) bulunur. Aşağıdaki testleri yapabilirsiniz:</p>
+<ol>
+  <li>Aşağıdaki komut dosyasını yazın:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a><span class="c1">//saati gösteren Java programı</span>
+<a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a>
+<a id="__codelineno-46-3" name="__codelineno-46-3" href="#__codelineno-46-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.io.*</span><span class="p">;</span>
+<a id="__codelineno-46-4" name="__codelineno-46-4" href="#__codelineno-46-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.*</span><span class="p">;</span>
+<a id="__codelineno-46-5" name="__codelineno-46-5" href="#__codelineno-46-5"></a>
+<a id="__codelineno-46-6" name="__codelineno-46-6" href="#__codelineno-46-6"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">heure</span><span class="p">{</span>
+<a id="__codelineno-46-7" name="__codelineno-46-7" href="#__codelineno-46-7"></a><span class="w">  </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">arg</span><span class="o">[]</span><span class="p">){</span>
+<a id="__codelineno-46-8" name="__codelineno-46-8" href="#__codelineno-46-8"></a><span class="w">     </span><span class="c1">// tarih ve saati alıyoruz</span>
+<a id="__codelineno-46-9" name="__codelineno-46-9" href="#__codelineno-46-9"></a><span class="w">     </span><span class="n">Date</span><span class="w"> </span><span class="n">maintenant</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">Date</span><span class="p">();</span>
+<a id="__codelineno-46-10" name="__codelineno-46-10" href="#__codelineno-46-10"></a><span class="w">      </span><span class="c1">// görüntüleme</span>
+<a id="__codelineno-46-11" name="__codelineno-46-11" href="#__codelineno-46-11"></a><span class="w">     </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Il est &quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getHours</span><span class="p">()</span><span class="o">+</span>
+<a id="__codelineno-46-12" name="__codelineno-46-12" href="#__codelineno-46-12"></a><span class="w">        </span><span class="s">&quot;:&quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getMinutes</span><span class="p">()</span><span class="o">+</span><span class="s">&quot;:&quot;</span><span class="o">+</span><span class="n">maintenant</span><span class="p">.</span><span class="na">getSeconds</span><span class="p">());</span>
+<a id="__codelineno-46-13" name="__codelineno-46-13" href="#__codelineno-46-13"></a><span class="w">  </span><span class="p">}</span><span class="c1">//ana işlev</span>
+<a id="__codelineno-46-14" name="__codelineno-46-14" href="#__codelineno-46-14"></a><span class="p">}</span><span class="c1">//sınıf</span>
+</code></pre></div>
+<ol>
+  <li>Bu programı <i>heure.java</i> adıyla kaydedin. DOS penceresini açın. <i>heure.java</i> dosyasının bulunduğu dizine gidin ve dosyayı derleyin:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>D:\data\java\essais&gt;c:\jdk1.3\bin\javac heure.java
+<a id="__codelineno-47-2" name="__codelineno-47-2" href="#__codelineno-47-2"></a>Note: heure.java uses or overrides a deprecated API.
+<a id="__codelineno-47-3" name="__codelineno-47-3" href="#__codelineno-47-3"></a>Note: Recompile with -deprecation for details.
+</code></pre></div>
+<p>Yukarıdaki komutta c:\jdk1.3\bin\javac kısmı, <em>javac.exe</em> derleyicisinin tam yoluyla değiştirilmelidir. <em>heure.java</em> ile aynı dizinde, <em>heure.class adlı</em> bir dosya bulunmalıdır; bu dosya, <em>java.exe</em> sanal makinesi tarafından çalıştırılacak programdır.</p>
+<ol>
+  <li>Programı çalıştırın:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>D:\data\java\essais&gt;c:\jdk1.3\bin\java heure
+<a id="__codelineno-48-2" name="__codelineno-48-2" href="#__codelineno-48-2"></a>Il est 10:44:2
+</code></pre></div>
+<p><span id="toc14772382" name="toc14772382" class="odt-bookmark-anchor"></span></p>
+<h3 id="818-apache-sunucusu">8.1.8. <span style="color: #4f81bd">Apache Sunucusu</span></h3>
+<p>EasyPhp uygulamasıyla Apache sunucusunu edinebileceğimizi görmüştük. Doğrudan edinmek için Apache&#x27;nin web sitesine gideceğiz: <strong>http://www.apache.org.</strong> Kurulum, sunucu için gerekli tüm dosyaların bulunduğu bir dizin yapısı oluşturur. Bu dizine <strong><em>&lt;apache&gt; adını</em></strong> verelim. Dizin, aşağıdakine benzer bir yapıya sahiptir:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>UNINST   ISU       118 805  23/06/00  17:09 Uninst.isu
+<a id="__codelineno-49-2" name="__codelineno-49-2" href="#__codelineno-49-2"></a>HTDOCS         &lt;REP&gt;        23/06/00  17:09 htdocs
+<a id="__codelineno-49-3" name="__codelineno-49-3" href="#__codelineno-49-3"></a>APACHE~1 DLL       299 008  25/02/00  21:11 ApacheCore.dll
+<a id="__codelineno-49-4" name="__codelineno-49-4" href="#__codelineno-49-4"></a>ANNOUN~1             3 000  23/02/00  16:51 Announcement
+<a id="__codelineno-49-5" name="__codelineno-49-5" href="#__codelineno-49-5"></a>ABOUT_~1            13 197  31/03/99  18:42 ABOUT_APACHE
+<a id="__codelineno-49-6" name="__codelineno-49-6" href="#__codelineno-49-6"></a>APACHE   EXE        20 480  25/02/00  21:04 Apache.exe
+<a id="__codelineno-49-7" name="__codelineno-49-7" href="#__codelineno-49-7"></a>KEYS                36 437  20/08/99  11:57 KEYS
+<a id="__codelineno-49-8" name="__codelineno-49-8" href="#__codelineno-49-8"></a>LICENSE              2 907  01/01/99  13:04 LICENSE
+<a id="__codelineno-49-9" name="__codelineno-49-9" href="#__codelineno-49-9"></a>MAKEFI~1 TMP        27 370  11/01/00  13:47 Makefile.tmpl
+<a id="__codelineno-49-10" name="__codelineno-49-10" href="#__codelineno-49-10"></a>README               2 109  01/04/98   6:59 README
+<a id="__codelineno-49-11" name="__codelineno-49-11" href="#__codelineno-49-11"></a>README   NT          3 223  19/03/99   9:55 README.NT
+<a id="__codelineno-49-12" name="__codelineno-49-12" href="#__codelineno-49-12"></a>WARNIN~1 TXT           339  21/09/98  13:09 WARNING-NT.TXT
+<a id="__codelineno-49-13" name="__codelineno-49-13" href="#__codelineno-49-13"></a>BIN            &lt;REP&gt;        23/06/00  17:09 bin
+<a id="__codelineno-49-14" name="__codelineno-49-14" href="#__codelineno-49-14"></a>MODULES        &lt;REP&gt;        23/06/00  17:09 modules
+<a id="__codelineno-49-15" name="__codelineno-49-15" href="#__codelineno-49-15"></a>ICONS          &lt;REP&gt;        23/06/00  17:09 icons
+<a id="__codelineno-49-16" name="__codelineno-49-16" href="#__codelineno-49-16"></a>LOGS           &lt;REP&gt;        23/06/00  17:09 logs
+<a id="__codelineno-49-17" name="__codelineno-49-17" href="#__codelineno-49-17"></a>CONF           &lt;REP&gt;        23/06/00  17:09 conf
+<a id="__codelineno-49-18" name="__codelineno-49-18" href="#__codelineno-49-18"></a>CGI-BIN        &lt;REP&gt;        23/06/00  17:09 cgi-bin
+<a id="__codelineno-49-19" name="__codelineno-49-19" href="#__codelineno-49-19"></a>PROXY          &lt;REP&gt;        23/06/00  17:09 proxy
+<a id="__codelineno-49-20" name="__codelineno-49-20" href="#__codelineno-49-20"></a>INSTALL  LOG         3 779  23/06/00  17:09 install.log
+</code></pre></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>conf
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache yapılandırma dosyalarının bulunduğu klasör</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>logs
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache günlük dosyaları klasörü</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>bin
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Apache&#x27;nin yürütülebilir dosyaları</div></td></tr></table>
+
+<p><span id="toc14772383" name="toc14772383" class="odt-bookmark-anchor"></span></p>
+<h4 id="8181-configuration">8.1.8.1. <span style="color: #4f81bd">Configuration</span></h4>
+<p><strong><em>&lt;Apache&gt;\conf</em></strong> klasöründe şu dosyalar bulunur: <em>httpd.conf, srm.conf, access.conf</em>. Apache&#x27;nin son sürümlerinde bu üç dosya, <em>httpd.conf</em> dosyasında birleştirilmiştir. Bu yapılandırma dosyasının önemli noktalarını daha önce ele almıştık. Aşağıdaki örneklerde testler için EasyPhp sürümündeki Apache ve dolayısıyla bu sürümün yapılandırma dosyası kullanılmıştır. Bu dosyada, web sayfaları dizin yapısının kök dizinini belirten <em>DocumentRoot</em>, <em>e:\program files\easyphp\www</em> olarak belirtilmiştir.</p>
+<p><span id="toc14772384" name="toc14772384" class="odt-bookmark-anchor"></span></p>
+<h4 id="8182-php-apache-baglants">8.1.8.2. <span style="color: #4f81bd">PHP - Apache bağlantısı</span></h4>
+<p>Test etmek için, içinde yalnızca şu satırı içeren <strong>intro.php</strong> dosyasını oluşturun:</p>
+<p><strong>&lt;? phpinfo() ?&gt;</strong></p>
+<p>ve bunu Apache sunucusunun kök dizinine yerleştirin (yukarıdaki <em>DocumentRoot</em>). URL dosyasını <strong>http://localhost/intro.php adresinden</strong> isteyin. <em>php</em> bilgilerinin bir listesi görünmelidir:</p>
+<p><img src="images/100000000000028900000172D6AA302A.png" width="649" height="370" style="width:17.171cm;height:9.79cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028900000172D6AA302A.png" /></p>
+<p>Aşağıdaki PHP komut dosyası saati gösterir. Bununla daha önce karşılaşmıştık:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>&lt;?
+<a id="__codelineno-53-2" name="__codelineno-53-2" href="#__codelineno-53-2"></a>   // zaman: 01/01/1970&#39;ten bu yana geçen milisaniye sayısı
+<a id="__codelineno-53-3" name="__codelineno-53-3" href="#__codelineno-53-3"></a>   // &quot;tarih-saat görüntüleme biçimi
+<a id="__codelineno-53-4" name="__codelineno-53-4" href="#__codelineno-53-4"></a>   // d: 2 basamaklı gün
+<a id="__codelineno-53-5" name="__codelineno-53-5" href="#__codelineno-53-5"></a>   // m: 2 basamaklı ay
+<a id="__codelineno-53-6" name="__codelineno-53-6" href="#__codelineno-53-6"></a>   // y: 2 basamaklı yıl
+<a id="__codelineno-53-7" name="__codelineno-53-7" href="#__codelineno-53-7"></a>   // H: saat 0,23
+<a id="__codelineno-53-8" name="__codelineno-53-8" href="#__codelineno-53-8"></a>   // i: dakika
+<a id="__codelineno-53-9" name="__codelineno-53-9" href="#__codelineno-53-9"></a>   // s: saniye
+<a id="__codelineno-53-10" name="__codelineno-53-10" href="#__codelineno-53-10"></a>  print &quot;Nous sommes le &quot; . date(&quot;d/m/y H:i:s&quot;,time());
+<a id="__codelineno-53-11" name="__codelineno-53-11" href="#__codelineno-53-11"></a>?&gt;
+</code></pre></div>
+<p>Bu metin dosyasını Apache sunucusunun kök dizinine (<em>DocumentRoot</em>) yerleştirelim ve adını date.php olarak değiştirelim. Bir tarayıcıyla URL adresini <strong>http://localhost/date.php şeklinde</strong> çağıralım. Aşağıdaki sayfa görüntülenir:</p>
+<p><img src="images/10000000000000FF0000004C3C348E29.png" width="255" height="76" style="width:6.747cm;height:2.011cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FF0000004C3C348E29.png" /></p>
+<p><span id="toc14772385" name="toc14772385" class="odt-bookmark-anchor"></span></p>
+<h4 id="8183-perl-apache-baglants">8.1.8.3. <span style="color: #4f81bd">PERL-APACHE bağlantısı</span></h4>
+<p>Bu, <strong>&lt;apache&gt;\conf\httpd.conf</strong> dosyasındaki <em>ScriptAlias /cgi-bin/ &quot;E:/Program Files/EasyPHP/cgi-bin/&quot;</em> biçimindeki bir satır sayesinde oluşturulur. Sözdizimi şöyledir:     <strong><mark style="background-color: #ffff00">ScriptAlias /cgi-bin/ &quot;&lt;cgi-bin&gt;&quot; </mark></strong>şeklindedir; burada <strong>&lt;cgi-bin&gt;,</strong> CGI komut dosyalarının yerleştirilebileceği klasördür. CGI (Common Gateway Interface), sunucu WEB ile uygulamalar arasındaki iletişim standardıdır. Bir istemci, web sunucusundan dinamik bir sayfa, yani bir program tarafından oluşturulan bir sayfa ister. Bu nedenle WEB sunucusu, sayfayı oluşturması için bir programa talepte bulunmalıdır. CGI, sunucu ile program arasındaki iletişimi, özellikle de bu iki varlık arasında bilgilerin aktarım şeklini tanımlar.</p>
+<p>Gerekirse, <em>ScriptAlias /cgi-bin/ &quot;&lt;cgi-bin&gt;&quot;</em> satırını değiştirin ve Apache sunucusunu yeniden başlatın. Ardından şu testi yapın:</p>
+<ol>
+  <li>Komut dosyasını yazın:
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>#!c:\perl\bin\perl.exe
+<a id="__codelineno-54-2" name="__codelineno-54-2" href="#__codelineno-54-2"></a>
+<a id="__codelineno-54-3" name="__codelineno-54-3" href="#__codelineno-54-3"></a># saati gösteren PERL betiği
+<a id="__codelineno-54-4" name="__codelineno-54-4" href="#__codelineno-54-4"></a>
+<a id="__codelineno-54-5" name="__codelineno-54-5" href="#__codelineno-54-5"></a># modüller
+<a id="__codelineno-54-6" name="__codelineno-54-6" href="#__codelineno-54-6"></a>use strict;
+<a id="__codelineno-54-7" name="__codelineno-54-7" href="#__codelineno-54-7"></a>
+<a id="__codelineno-54-8" name="__codelineno-54-8" href="#__codelineno-54-8"></a># program
+<a id="__codelineno-54-9" name="__codelineno-54-9" href="#__codelineno-54-9"></a>my ($secondes,$minutes,$heure)=localtime(time);
+<a id="__codelineno-54-10" name="__codelineno-54-10" href="#__codelineno-54-10"></a>print <span class="err">&lt;</span><span class="p">&lt;</span><span class="nt">FINHTML</span>
+<a id="__codelineno-54-11" name="__codelineno-54-11" href="#__codelineno-54-11"></a><span class="na">Content-Type:</span> <span class="na">text</span><span class="err">/</span><span class="na">html</span>
+<a id="__codelineno-54-12" name="__codelineno-54-12" href="#__codelineno-54-12"></a>
+<a id="__codelineno-54-13" name="__codelineno-54-13" href="#__codelineno-54-13"></a><span class="err">&lt;</span><span class="na">html</span><span class="p">&gt;</span>
+<a id="__codelineno-54-14" name="__codelineno-54-14" href="#__codelineno-54-14"></a> <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-54-15" name="__codelineno-54-15" href="#__codelineno-54-15"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>heure<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-54-16" name="__codelineno-54-16" href="#__codelineno-54-16"></a> <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-54-17" name="__codelineno-54-17" href="#__codelineno-54-17"></a> <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-54-18" name="__codelineno-54-18" href="#__codelineno-54-18"></a>  <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Il est $heure:$minutes:$secondes<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<a id="__codelineno-54-19" name="__codelineno-54-19" href="#__codelineno-54-19"></a> <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-54-20" name="__codelineno-54-20" href="#__codelineno-54-20"></a>FINHTML
+<a id="__codelineno-54-21" name="__codelineno-54-21" href="#__codelineno-54-21"></a>;
+</code></pre></div>
+<ol>
+  <li>Bu betiği <i>&lt;cgi-bin&gt;\heure.pl </i>konumuna yerleştirin; burada <i>&lt;cgi-bin&gt;</i>, CGI betiklerini barındırabilecek klasördür (bkz. <i>httpd.conf</i>). İlk satırdaki <i>#!c:\perl\bin\perl.exe</i>, <i>perl.exe</i> yürütülebilir dosyasının yolunu belirtir. Gerekirse bunu değiştirin.
+  </li>
+  <li>Henüz yapılmadıysa Apache’yi başlatın
+  </li>
+  <li>Bir tarayıcıyla URL dosyasını<i> http://localhost/cgi-bin/heure.pl</i> adresinden çağırın. Aşağıdaki sayfa görüntülenir:
+  </li>
+</ol>
+
+<p><img src="images/10000000000000E90000005AE3481F09.png" width="233" height="90" style="width:6.165cm;height:2.381cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E90000005AE3481F09.png" /></p>
+<p><span id="toc14772386" name="toc14772386" class="odt-bookmark-anchor"></span></p>
+<h3 id="819-pws-sunucusu">8.1.9. <span style="color: #4f81bd">PWS sunucusu</span></h3>
+<p><span id="toc14772387" name="toc14772387" class="odt-bookmark-anchor"></span></p>
+<h4 id="8191-installation">8.1.9.1. <span style="color: #4f81bd">Installation</span></h4>
+<p>PWS sunucusu (Personal Web Server), Microsoft&#x27;un IIS sunucusunun (Internet Information Server) kişisel bir sürümüdür. Microsoft&#x27;un sunucusu, NT ve 2000 işletim sistemli makinelerde mevcuttur. Win9x sistemlerinde, PWS normalde Internet Explorer kurulum paketi ile birlikte gelir. Ancak varsayılan olarak yüklenmez. IE&#x27;in özel kurulumunu seçip PWS&#x27;in yüklenmesini talep etmeniz gerekir. Ayrıca, bu bileşen <em>Windows 95 için NT 4.0 Option Pack&#x27;te</em> de mevcuttur.</p>
+<p><span id="toc14772388" name="toc14772388" class="odt-bookmark-anchor"></span></p>
+<h4 id="8192-ilk-testler">8.1.9.2. <span style="color: #4f81bd">İlk testler</span></h4>
+<p>PWS sunucusundaki web sayfalarının kök dizini <em>sürücü:\inetpub\wwwroot</em> şeklindedir; burada <em>sürücü,</em> PWS&#x27;i kurduğunuz diski ifade eder. Bundan sonra bu sürücünün D olduğunu varsayıyoruz. Dolayısıyla <em>http://machine/rep1/page1.html</em> URL&#x27;si, <em>d:\inetpub\wwwroot\rep1\page1.html</em> dosyasına karşılık gelecektir. PWS sunucusu, <strong>.asp</strong> (Active Server Pages) uzantılı tüm dosyaları, bir HTML sayfası oluşturmak için çalıştırması gereken bir komut dosyası olarak yorumlar.</p>
+<p>PWS varsayılan olarak 80 numaralı bağlantı noktasında çalışır. Apache web sunucusu da öyle... Dolayısıyla, her iki sunucuya da sahipseniz, PWS ile çalışmak için Apache&#x27;yi durdurmanız gerekir. Diğer bir çözüm ise Apache&#x27;yi başka bir bağlantı noktasında çalışacak şekilde yapılandırmaktır. Bunun için Apache yapılandırma dosyasında <mark style="background-color: #ffff00">Port 80 </mark>satırını <mark style="background-color: #ffff00">Port 81 </mark>ile değiştirirseniz, Apache artık 81 numaralı bağlantı noktasında çalışacak ve PWS ile aynı anda kullanılabilecektir. PWS başlatılmışken, URL http://localhost adresine erişilirse, aşağıdakine benzer bir sayfa görüntülenir:</p>
+<p><img src="images/10000000000001F3000000D2F165A6EC.png" width="499" height="210" style="width:13.203cm;height:5.556cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F3000000D2F165A6EC.png" /></p>
+<p><span id="toc14772389" name="toc14772389" class="odt-bookmark-anchor"></span></p>
+<h4 id="8193-php-pws-baglants">8.1.9.3. <span style="color: #4f81bd">PHP - PWS bağlantısı</span></h4>
+<ol>
+  <li>Aşağıda, kayıt defterini değiştirmek için hazırlanmış bir <b>.reg </b>dosyası bulunmaktadır. Kayıt defterini değiştirmek için bu dosyaya çift tıklayın. Burada gerekli olan <i>dll</i>, php yürütülebilir dosyasıyla birlikte <i>d:\php4</i> içinde yer almaktadır. Gerekirse değiştirin. DLL dosyasının yolunda \ karakterleri iki kez yazılmalıdır.
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>REGEDIT4
+<a id="__codelineno-55-2" name="__codelineno-55-2" href="#__codelineno-55-2"></a>
+<a id="__codelineno-55-3" name="__codelineno-55-3" href="#__codelineno-55-3"></a>[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\w3svc\parameters\Script Map]
+<a id="__codelineno-55-4" name="__codelineno-55-4" href="#__codelineno-55-4"></a>&quot;.php&quot;=&quot;d:\\php4\\php4isapi.dll&quot;
+</code></pre></div>
+<ol>
+  <li>Kayıt defterindeki değişikliğin geçerli olması için sistemi yeniden başlatın.
+  </li>
+</ol>
+
+<ol>
+  <li><i>d:\inetpub\wwwroot&#x27;te </i>(PWS sunucusunun kök dizini) bir <b>php</b> klasörü oluşturun. Bunu yaptıktan sonra, PWS&#x27;i etkinleştirin ve &quot;Gelişmiş&quot; sekmesine gidin. Sanal bir klasör oluşturmak için “Ekle” düğmesini seçin:
+  </li>
+</ol>
+
+<p><em>Dizin/Gözat: d:\inetpub\wwwroot\php</em></p>
+<p><em>Takma ad: php</em></p>
+<p><em>&quot;Çalıştır&quot; kutucuğunu işaretleyin.</em></p>
+<ol>
+  <li>Tüm ayarları onaylayın ve PWS&#x27;i yeniden başlatın. <i>d:\inetpub\wwwroot\php</i> dosyasına, yalnızca aşağıdaki satırı içeren <b>intro.php</b> dosyasını ekleyin:
+  </li>
+</ol>
+
+<p><strong>&lt;? phpinfo() ?&gt;</strong></p>
+<ol>
+  <li>PWS sunucusundan<i> http://localhost/php/intro.php adresindeki</i> URL dosyasını isteyin. Apache ile daha önce görüntülenen PHP bilgileri listesi görünmelidir.
+  </li>
+</ol>
+
+<p><span id="toc14772390" name="toc14772390" class="odt-bookmark-anchor"></span></p>
+<h3 id="8110-tomcat-java-servletleri-ve-jsp-sayfalar-java-sunucu-sayfalar">8.1.10. <span style="color: #4f81bd">Tomcat: Java servletleri ve JSP sayfaları (Java Sunucu Sayfaları)</span></h3>
+<p>Tomcat, servletler (web sunucusu tarafından çalıştırılan Java programları) aracılığıyla HTML sayfaları veya Java kodu ile JSP kodunu birleştiren JSP (Java Sunucu Sayfaları) sayfaları oluşturmaya olanak tanıyan bir web sunucusudur. Bu, Microsoft’un IIS/PWS sunucusundaki ASP (Active Server Pages) sayfalarının karşılığıdır; burada VBScript veya JavaScript kodu ile HTML kodu birleştirilir.</p>
+<p><span id="toc14772391" name="toc14772391" class="odt-bookmark-anchor"></span></p>
+<h4 id="81101-installation">8.1.10.1. <span style="color: #4f81bd">Installation</span></h4>
+<p>Tomcat, URL adresinde mevcuttur: <strong>http://jakarta.apache.org.</strong>  Bir .exe kurulum dosyası indirilir. Bu programı çalıştırdığınızda, öncelikle hangi JDK&#x27;i kullanacağını belirtir. Nitekim Tomcat, kurulabilmesi ve ardından Java servlet&#x27;lerini derleyip çalıştırabilmesi için bir JDK&#x27;e ihtiyaç duyar. Bu nedenle, Tomcat’ı kurmadan önce bir Java sürümü yüklemiş olmanız gerekir. En güncel sürümün kullanılması tavsiye edilir. Kurulum, &lt;tomcat&gt; dizin yapısını oluşturacaktır:</p>
+<p><img src="images/10000000000000AC000000AA46B5972C.png" width="172" height="170" style="width:4.551cm;height:4.498cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AC000000AA46B5972C.png" /></p>
+<p>Kurulum, bu arşivi bir dizine açmaktan ibarettir. Yolunda boşluk içermeyen adlar bulunan bir dizin seçin (örneğin &quot;Program Files&quot; gibi olmamalıdır); bunun nedeni, Tomcat kurulum sürecinde bir hata bulunmasıdır. Örneğin C:\tomcat veya D:\tomcat gibi bir dizin seçin. Bu dizine <strong>&lt;tomcat&gt;</strong> diyelim. İçinde <strong>jakarta-tomcat</strong> adlı bir klasör bulunur ve bunun içinde de şu dizin yapısı yer alır:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a>LOGS           &lt;REP&gt;        15/11/00   9:04 logs
+<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a>LICENSE              2 876  18/04/00  15:56 LICENSE
+<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a>CONF           &lt;REP&gt;        15/11/00   8:53 conf
+<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a>DOC            &lt;REP&gt;        15/11/00   8:53 doc
+<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a>LIB            &lt;REP&gt;        15/11/00   8:53 lib
+<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a>SRC            &lt;REP&gt;        15/11/00   8:53 src
+<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a>WEBAPPS        &lt;REP&gt;        15/11/00   8:53 webapps
+<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a>BIN            &lt;REP&gt;        15/11/00   8:53 bin
+<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a>WORK           &lt;REP&gt;        15/11/00   9:04 work
+</code></pre></div>
+<p><span id="toc14772392" name="toc14772392" class="odt-bookmark-anchor"></span></p>
+<h4 id="81102-tomcat-web-sunucusunu-baslatmadurdurma">8.1.10.2. <span style="color: #4f81bd">Tomcat Web Sunucusunu Başlatma/Durdurma</span></h4>
+<p>Tomcat, Apache veya PWS gibi bir web sunucusudur. Sunucuyu başlatmak için programlar menüsünde bulunan bağlantıları kullanabilirsiniz:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>Start Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Tomcat&#x27;i başlatmak için</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>Stop Tomcat
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">durdurmak için</div></td></tr></table>
+
+<p>Tomcat başlatıldığında, aşağıdaki içeriğe sahip bir DOS penceresi açılır:</p>
+<p><img src="images/10000000000001300000006238751BC5.png" width="304" height="98" style="width:8.043cm;height:2.593cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001300000006238751BC5.png" /></p>
+<p>Bu DOS penceresini simge durumuna getirebilirsiniz. Tomcat aktif olduğu sürece pencere açık kalacaktır. Ardından ilk testlere geçebilirsiniz. Tomcat web sunucusu 8080 numaralı bağlantı noktasında çalışır. Tomcat başlatıldıktan sonra, bir web tarayıcısı açın ve <strong>http://localhost:8080</strong> adresine erişin. Aşağıdaki sayfayı görmelisiniz:</p>
+<p><img src="images/10000000000001930000011E74DBF1C6.png" width="403" height="286" style="width:10.663cm;height:7.567cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001930000011E74DBF1C6.png" /></p>
+<p><strong>Servlet Örnekleri</strong> bağlantısını takip edin:</p>
+<p><img src="images/10000000000002750000009DD0BB5A7B.png" width="604" height="151" style="width:15.991cm;height:3.992cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002750000009DD0BB5A7B.png" /></p>
+<p><em>RequestParameters</em> sayfasındaki <em>Execute</em> bağlantısına, ardından da <em>Source</em> bağlantısına tıklayın. Böylece Java servlet&#x27;in ne olduğu konusunda ilk fikir edinebilirsiniz. JSP sayfalarındaki bağlantılarla da aynı işlemi yapabilirsiniz.</p>
+<p>Tomcat’ı durdurmak için program menüsündeki <em>“Stop Tomcat”</em> bağlantısını kullanacağız.</p>
+<p><span id="toc14772393" name="toc14772393" class="odt-bookmark-anchor"></span></p>
+<h3 id="8111-jbuilder">8.1.11. <span style="color: #4f81bd">Jbuilder</span></h3>
+<p>Jbuilder, bir Java uygulama geliştirme ortamıdır. Grafik arayüz içermeyen Java servlet&#x27;leri oluşturmak için böyle bir ortama sahip olmak zorunlu değildir. Bir metin düzenleyici ve bir JDK yeterlidir. Ancak JBuilder, önceki tekniğe kıyasla bazı avantajlar sunar:</p>
+<ul>
+  <li>hata ayıklama kolaylığı: derleyici, programdaki hatalı satırları bildirir ve bu satırlara kolayca ulaşılabilir
+  </li>
+  <li>kod önerisi: Bir Java nesnesi kullanıldığında, JBuilder bu nesnenin özellik ve yöntemlerinin listesini satır içinde gösterir. Çoğu Java nesnesinin hatırlanması zor çok sayıda özelliğe ve yönteme sahip olduğu düşünüldüğünde, bu çok kullanışlıdır.
+  </li>
+</ul>
+
+<p>JBuilder&#x27;e <strong>http://www.borland.com/jbuilder</strong> adresinden ulaşılabilir. Yazılımı edinmek için bir form doldurulması gerekir. Etkinleştirme anahtarı e-posta ile gönderilir. Örneğin, JBuilder 7&#x27;yi kurmak için şu adımlar izlendi:</p>
+<ul>
+  <li>üç adet zip dosyası indirildi: uygulama, belgeler ve örnekler için. Bu zip dosyalarının her biri, JBuilder sitesinde ayrı bir bağlantı altında yer alıyor.
+  </li>
+  <li>Önce uygulama, ardından belgeler ve son olarak örnekler yüklendi
+  </li>
+  <li>Uygulamayı ilk kez başlattığınızda bir etkinleştirme anahtarı istenir: bu, size e-posta ile gönderilen anahtardır. Sürüm 7&#x27;de bu anahtar, aslında bir metin dosyasının tamamıdır ve örneğin JB7 kurulum klasörüne yerleştirilebilir. Anahtar istendiğinde, söz konusu dosyayı belirtmeniz yeterlidir. Bu işlem yapıldıktan sonra anahtar bir daha istenmeyecektir.
+  </li>
+</ul>
+
+<p>JBuilder&#x27;i Java servlet&#x27;leri oluşturmak için kullanmak istiyorsanız, yapılması gereken birkaç yararlı ayar vardır. Aslında, &quot;kişisel Jbuilder&quot; olarak adlandırılan sürüm, Java ile web geliştirme yapmak için gerekli tüm sınıfları içermeyen, hafifletilmiş bir sürümdür. JBuilder&#x27;in Tomcat tarafından sağlanan sınıf kütüphanelerini kullanmasını sağlayabilirsiniz. Bunun için şu adımları izleyin:</p>
+<ul>
+  <li>JBuilder&#x27;i çalıştırın
+  </li>
+</ul>
+
+<p><img src="images/1000000000000336000000C712E719CB.png" width="680" height="165" style="width:17.979cm;height:4.353cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000336000000C712E719CB.png" /></p>
+<ul>
+  <li><i>Tools/Configure</i> seçeneğini etkinleştirin <i>JDKs</i>
+  </li>
+</ul>
+
+<p><img src="images/1000000000000348000000FC3E5ED2E5.png" width="680" height="204" style="width:17.979cm;height:5.398cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000348000000FC3E5ED2E5.png" /></p>
+<p>Yukarıdaki <em>JDK Ayarları</em> bölümünde, normalde <em>Name</em> alanında JDK 1.3.1 sürümü bulunur. Daha yeni bir JDK sürümünüz varsa, <em>Change</em> düğmesini kullanarak bu sürümün kurulum dizinini belirtin. Yukarıda, JDK 1.4 sürümünün kurulu olduğu <em>E:\Program Files\jdk14</em> dizini belirtilmiştir. Artık JBuilder, derleme ve çalıştırma işlemleri için bu JDK sürümünü kullanacaktır. (Sınıf, Kaynak, Belgeler) bölümünde, JBuilder tarafından taranacak tüm sınıf kütüphanelerinin listesi bulunur; burada JDK 1.4 sürümünün sınıfları yer almaktadır. Bu sürümün sınıfları, Java ile web geliştirme yapmak için yeterli değildir. Diğer sınıf kütüphanelerini eklemek için <em>Add</em> düğmesini kullanır ve kullanmak istediğiniz ek <em>.jar</em> dosyalarını belirtirsiniz. .jar dosyaları sınıf kütüphaneleridir. Tomcat 4.x, web geliştirme için gerekli tüm sınıf kütüphanelerini beraberinde getirir. Bunlar, <em>&lt;tomcat&gt;\common\lib</em> dizininde bulunur; burada <em>&lt;tomcat&gt;</em>, Tomcat&#x27;in kurulum dizinidir:</p>
+<p><img src="images/100000000000028D0000010D9D0A86D8.png" width="653" height="269" style="width:17.277cm;height:7.117cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028D0000010D9D0A86D8.png" /></p>
+<p><em>Add</em> düğmesi ile bu kütüphaneleri, JBuilder tarafından taranan kütüphane listesine tek tek ekleyeceğiz:</p>
+<p><img src="images/100000000000021700000114277D4A9F.png" width="535" height="276" style="width:14.155cm;height:7.303cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021700000114277D4A9F.png" /></p>
+<p>Artık, J2EE standardına uygun Java programlarını, özellikle de Java servlet&#x27;lerini derleyebiliriz. JBuilder yalnızca derleme için kullanılır; yürütme işlemi ise derslerde açıklanan yöntemlere göre daha sonra Tomcat tarafından gerçekleştirilir.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        <strong>Serge Tahé</strong> tarafından yazılan bu kurs-eğitim kılavuzu,
+        <em>Creative Commons Atıf – Ticari Olmayan Kullanım –
+        Aynı Lisansla Paylaş 3.0 Değiştirilmemiş</em> lisansının koşullarına göre kamuoyuna sunulmaktadır.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
